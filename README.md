@@ -6,15 +6,11 @@ Ako po si Peter, my nickname is Peter, which is short for Raphael. My favorite s
 # Franco Mateo Molina (FrancoMolina902)
 I am introverted and adventurous. My hobbies are playing sports, online games and musical instruments such as the Piano.
 
-# Joaquin Ethan Arellano (username)
+# Joaquin Ethan Arellano (Solus-Tenebirs)
 <br>
 
 **I am a person and I am alive. That is all, thank you**
 
 <br>
 
-*PS. If anyone wants to duel me in minecraft, my tlauncher ign is S0lus_tenebris and I mostly main SpearMace*
-
-<br>
-
-*I can also tnt cart*
+*Sint casus semper tibi faventes.*
