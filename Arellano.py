@@ -1,3 +1,4 @@
+#Arellano, Joaquin Ethan D.
 class Playlist:
 
     def __init__(self, name="My Playlist"):
