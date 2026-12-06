@@ -10,9 +10,9 @@ class Playlist:
 
     def getByTitle(self, song_title):
         target = song_title.strip().lower()
-        for Song in self._songs:
-            if Song.title.lower() == target:
-                return Song
+        for song in self._songs:
+            if song.title.lower() == target:
+                return song
         return None
 
     def getAll(self):
@@ -20,8 +20,8 @@ class Playlist:
 
     def removeByTitle(self, song_title):
         target = Song_title.strip().lower()
-        for index, Song in enumerate(self._songs):
-            if Song.title.lower() == target:
+        for index, song in enumerate(self._songs):
+            if song.title.lower() == target:
                 del self._songs[index]
                 return True
         return False
