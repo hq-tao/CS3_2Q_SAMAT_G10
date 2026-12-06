@@ -1,6 +1,5 @@
 #Franco Mateo S.P. Molina
 
-
 def print_menu():
     print("\n=== Music Playlist Manager ===")
     print("1. Add song (add)")
